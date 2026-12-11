@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 06254a5deff9fdc40b74b0843dc21b41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3480668499228265787
+    second: Toreroh_0
+  - first:
+      213: 5331909897262188882
+    second: Toreroh_1
+  - first:
+      213: -1101478996086842770
+    second: Toreroh_2
+  - first:
+      213: -1473957856610115256
+    second: Toreroh_3
+  - first:
+      213: 3532423877927103202
+    second: Toreroh_4
+  - first:
+      213: -8104107073465581448
+    second: Toreroh_5
+  - first:
+      213: -1016759067277293724
+    second: Toreroh_6
+  - first:
+      213: 6160657727716526657
+    second: Toreroh_7
+  - first:
+      213: -2594233787198155923
+    second: Toreroh_8
+  - first:
+      213: 3276242192079173532
+    second: Toreroh_9
+  - first:
+      213: -6495569031642890126
+    second: Toreroh_10
+  - first:
+      213: -3314315428347639580
+    second: Toreroh_11
+  - first:
+      213: -8551390187804638292
+    second: Toreroh_12
+  - first:
+      213: -3238695436754360590
+    second: Toreroh_13
+  - first:
+      213: 2198699652804724356
+    second: Toreroh_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Toreroh_0
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 600
+        width: 111
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d84650f81dd4030800000000000000
+      internalID: 3480668499228265787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_1
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 600
+        width: 109
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259c3b84dcfbef940800000000000000
+      internalID: 5331909897262188882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_2
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 457
+        width: 142
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a90be50b2c6b0f0800000000000000
+      internalID: -1101478996086842770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_3
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 457
+        width: 149
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841abd683237b8be0800000000000000
+      internalID: -1473957856610115256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_4
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 457
+        width: 151
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eae3f72dc0b50130800000000000000
+      internalID: 3532423877927103202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_5
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 457
+        width: 154
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8708a58dd8d688f80800000000000000
+      internalID: -8104107073465581448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_6
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 308
+        width: 117
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46787cce30fb3e1f0800000000000000
+      internalID: -1016759067277293724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_7
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 333
+        width: 113
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a0f43109d0f7550800000000000000
+      internalID: 6160657727716526657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_8
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 170
+        width: 94
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63dcb98d1e6ffbd0800000000000000
+      internalID: -2594233787198155923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_9
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 173
+        width: 131
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97b6095aec877d20800000000000000
+      internalID: 3276242192079173532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_10
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 156
+        width: 150
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270c5e6716a1bd5a0800000000000000
+      internalID: -6495569031642890126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_11
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 156
+        width: 157
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e80ebb8daf2102d0800000000000000
+      internalID: -3314315428347639580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_12
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 8
+        width: 149
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3c4207eeb535980800000000000000
+      internalID: -8551390187804638292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_13
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 37
+        width: 137
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6e39cd8a7dd03d0800000000000000
+      internalID: -3238695436754360590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toreroh_14
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 8
+        width: 75
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486433d5fa9538e10800000000000000
+      internalID: 2198699652804724356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Toreroh_0: 3480668499228265787
+      Toreroh_1: 5331909897262188882
+      Toreroh_10: -6495569031642890126
+      Toreroh_11: -3314315428347639580
+      Toreroh_12: -8551390187804638292
+      Toreroh_13: -3238695436754360590
+      Toreroh_14: 2198699652804724356
+      Toreroh_2: -1101478996086842770
+      Toreroh_3: -1473957856610115256
+      Toreroh_4: 3532423877927103202
+      Toreroh_5: -8104107073465581448
+      Toreroh_6: -1016759067277293724
+      Toreroh_7: 6160657727716526657
+      Toreroh_8: -2594233787198155923
+      Toreroh_9: 3276242192079173532
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
