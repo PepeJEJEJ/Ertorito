@@ -75,9 +75,37 @@ public class ToroController : MonoBehaviour
         direction = startingDirection < 0 ? -1 : 1;
         if (TryGetPatrolBounds(out float leftEdge, out float rightEdge))
         {
-            bool startAtRight = Mathf.Abs(body.position.x - rightEdge) < Mathf.Abs(body.position.x - leftEdge);
+            ToreroController player = FindFirstObjectByType<ToreroController>();
+            Collider2D playerCollider = player != null ? player.GetComponentInChildren<Collider2D>() : null;
+            float referenceX = playerCollider != null
+                ? playerCollider.bounds.center.x
+                : player != null ? player.transform.position.x : body.position.x;
+            float leftDistance = Mathf.Abs(referenceX - leftEdge);
+            float rightDistance = Mathf.Abs(referenceX - rightEdge);
+            bool startAtRight = rightDistance > leftDistance;
+            float spawnX = startAtRight ? rightEdge : leftEdge;
+            bool spawnNeedsOffset = false;
+
+            if (playerCollider != null && toroCollider != null)
+            {
+                float minimumDistance = toroCollider.bounds.extents.x + playerCollider.bounds.extents.x + 0.5f;
+                bool leftIsSafe = leftDistance >= minimumDistance;
+                bool rightIsSafe = rightDistance >= minimumDistance;
+
+                if (leftIsSafe || rightIsSafe)
+                    startAtRight = rightIsSafe && (!leftIsSafe || rightDistance >= leftDistance);
+                else
+                {
+                    startAtRight = rightDistance >= leftDistance;
+                    spawnX = referenceX + (startAtRight ? minimumDistance : -minimumDistance);
+                    spawnNeedsOffset = true;
+                    Debug.LogWarning("No cabe el toro junto al borde sin solaparse con el torero; se ha separado de él al aparecer.", this);
+                }
+            }
+
             direction = startAtRight ? -1 : 1;
-            body.position = new Vector2(startAtRight ? rightEdge : leftEdge, body.position.y);
+            float startX = spawnNeedsOffset ? spawnX : (startAtRight ? rightEdge : leftEdge);
+            body.position = new Vector2(startX, body.position.y);
         }
         else
         {
@@ -137,7 +165,7 @@ public class ToroController : MonoBehaviour
         if (player == null || scoredPlayers.Contains(player) || !handledPlayers.Add(player))
             return;
 
-        if (toroCollider != null && player.TryScoreOle(toroCollider.bounds))
+        if (player.TryScoreOle())
         {
             scoredPlayers.Add(player);
             RegisterOle(player);
@@ -193,15 +221,14 @@ public class ToroController : MonoBehaviour
         oleSensorCollider.isTrigger = true;
         Bounds bullBounds = toroCollider.bounds;
         Vector3 sensorCenter = bullBounds.center;
-        sensorCenter.y += bullBounds.extents.y * 0.3f;
         sensorTransform.localPosition = transform.InverseTransformPoint(sensorCenter);
 
         Vector3 rootScale = transform.lossyScale;
         float scaleX = Mathf.Max(0.001f, Mathf.Abs(rootScale.x));
         float scaleY = Mathf.Max(0.001f, Mathf.Abs(rootScale.y));
         oleSensorCollider.size = new Vector2(
-            bullBounds.size.x * 0.7f / scaleX,
-            bullBounds.size.y * 0.2f / scaleY);
+            bullBounds.size.x / scaleX,
+            bullBounds.size.y / scaleY);
 
         oleSensor = sensorTransform.GetComponent<ToroOleSensor>();
         if (oleSensor == null)
@@ -280,7 +307,16 @@ public class ToroController : MonoBehaviour
     public void ReleaseOlePass(ToreroController player)
     {
         if (player != null)
+        {
             scoredPlayers.Remove(player);
+            SetPlayerOleCollision(player, false);
+        }
+    }
+
+    public void SetPlayerOleCollision(ToreroController player, bool ignored)
+    {
+        if (player != null && toroCollider != null)
+            player.SetToroCollisionIgnored(toroCollider, ignored);
     }
 
     private void SetAnimationFrames(Sprite[] frames)
@@ -313,7 +349,7 @@ public class ToroController : MonoBehaviour
         if (player == null || toroCollider == null)
             return;
 
-        if (!player.TryScoreOle(toroCollider.bounds))
+        if (!player.TryScoreOle())
             return;
 
         scoredPlayers.Add(player);

@@ -444,7 +444,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &882496412
 SpriteRenderer:
   serializedVersion: 3
@@ -492,9 +492,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5261532851243191844, guid: 3c5881885783f954ba0e0947eb9af733, type: 3}
+  m_Sprite: {fileID: 6411075585339444984, guid: 3c5881885783f954ba0e0947eb9af733, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -514,8 +514,8 @@ Transform:
   m_GameObject: {fileID: 882496411}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.051733077, y: 3.443074, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -2.3, y: 1.2, z: 0}
+  m_LocalScale: {x: 0.35, y: 0.35, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -921,8 +921,8 @@ Transform:
   m_GameObject: {fileID: 1549765095}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.0804, y: -5.86, z: 0}
-  m_LocalScale: {x: 1.5122386, y: 1.27, z: 1}
+  m_LocalPosition: {x: -0.0055, y: -5.86, z: 0}
+  m_LocalScale: {x: 1.5024091, y: 1.27, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1211,6 +1211,8 @@ MonoBehaviour:
   - {fileID: 2198699652804724356, guid: 06254a5deff9fdc40b74b0843dc21b41, type: 3}
   idleFramesPerSecond: 2
   movementFramesPerSecond: 10
+  hitAnimationStartFrame: 12
+  hitAnimationEndFrame: 13
 --- !u!95 &1829259559
 Animator:
   serializedVersion: 7
@@ -1328,7 +1330,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   scoreText: {fileID: 0}
   lifeIcons: []
-  oleMessage: {fileID: 0}
+  oleMessage: {fileID: 882496411}
   oleMessageDuration: 1
   gameOverPanel: {fileID: 0}
   pauseOnGameOver: 1
