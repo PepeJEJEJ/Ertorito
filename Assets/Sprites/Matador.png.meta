@@ -1,0 +1,1393 @@
+fileFormatVersion: 2
+guid: 2cf91e29537e6434abfc97584994ae8e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3818433666691476980
+    second: Matador_0
+  - first:
+      213: 3089621819586959182
+    second: Matador_1
+  - first:
+      213: 6221641143976837021
+    second: Matador_2
+  - first:
+      213: 12320232648666757
+    second: Matador_3
+  - first:
+      213: 2508880779614881622
+    second: Matador_4
+  - first:
+      213: -8268326979615377477
+    second: Matador_5
+  - first:
+      213: -5858515916802063350
+    second: Matador_6
+  - first:
+      213: -4581554351680798635
+    second: Matador_7
+  - first:
+      213: 645074574045761192
+    second: Matador_8
+  - first:
+      213: 2442322910844162573
+    second: Matador_9
+  - first:
+      213: -2602457837642061547
+    second: Matador_10
+  - first:
+      213: 5231223621144196979
+    second: Matador_11
+  - first:
+      213: 1099940467973358774
+    second: Matador_12
+  - first:
+      213: 5445090830130771127
+    second: Matador_13
+  - first:
+      213: 8916271592989602017
+    second: Matador_14
+  - first:
+      213: 7332181097810721445
+    second: Matador_15
+  - first:
+      213: 587500049827102806
+    second: Matador_16
+  - first:
+      213: -3711092695157648832
+    second: Matador_17
+  - first:
+      213: 2261838585138222652
+    second: Matador_18
+  - first:
+      213: -86800816597188625
+    second: Matador_19
+  - first:
+      213: -6069446546626606286
+    second: Matador_20
+  - first:
+      213: -3025073963230336595
+    second: Matador_21
+  - first:
+      213: 2633124408948173392
+    second: Matador_22
+  - first:
+      213: 1836920219215380920
+    second: Matador_23
+  - first:
+      213: 4530605928886806658
+    second: Matador_24
+  - first:
+      213: 6787390707766203513
+    second: Matador_25
+  - first:
+      213: -3016556938723443076
+    second: Matador_26
+  - first:
+      213: -3649193452774469056
+    second: Matador_27
+  - first:
+      213: 8194164591599622599
+    second: Matador_28
+  - first:
+      213: 5217249832060113527
+    second: Matador_29
+  - first:
+      213: 4204895039767514378
+    second: Matador_30
+  - first:
+      213: -6454349982763039456
+    second: Matador_31
+  - first:
+      213: -4788127304550138583
+    second: Matador_32
+  - first:
+      213: 6051161292768178345
+    second: Matador_33
+  - first:
+      213: -5326188005408339412
+    second: Matador_34
+  - first:
+      213: 1960671913684737755
+    second: Matador_35
+  - first:
+      213: 4564739672050345055
+    second: Matador_36
+  - first:
+      213: -185692129678538868
+    second: Matador_37
+  - first:
+      213: -5705417559624942760
+    second: Matador_38
+  - first:
+      213: 4053946565055703531
+    second: Matador_39
+  - first:
+      213: -8874179856318263961
+    second: Matador_40
+  - first:
+      213: 7459693814761814944
+    second: Matador_41
+  - first:
+      213: -344919021080176819
+    second: Matador_42
+  - first:
+      213: 309929544542749614
+    second: Matador_43
+  - first:
+      213: 6664243668079919941
+    second: Matador_44
+  - first:
+      213: -2058111745185372331
+    second: Matador_45
+  - first:
+      213: -5211822645127984357
+    second: Matador_46
+  - first:
+      213: -4633718709233227188
+    second: Matador_47
+  - first:
+      213: 6786501547149801279
+    second: Matador_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Matador_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 833
+        width: 96
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fda98d503dcdf430800000000000000
+      internalID: 3818433666691476980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 849
+        width: 71
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47d6c6ecaa80ea20800000000000000
+      internalID: 3089621819586959182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 849
+        width: 80
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb1b228a5b75650800000000000000
+      internalID: 6221641143976837021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 849
+        width: 164
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ee292bf25cb2000800000000000000
+      internalID: 12320232648666757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_4
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 849
+        width: 85
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65700c4c6c551d220800000000000000
+      internalID: 2508880779614881622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_5
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 849
+        width: 85
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb73f356b60014d80800000000000000
+      internalID: -8268326979615377477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_6
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 849
+        width: 133
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a048a0c30de52bea0800000000000000
+      internalID: -5858515916802063350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_7
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 849
+        width: 138
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550cbec579c0b60c0800000000000000
+      internalID: -4581554351680798635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 641
+        width: 123
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae42a748e3c3f800800000000000000
+      internalID: 645074574045761192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 759
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d021aa75fbfd4e120800000000000000
+      internalID: 2442322910844162573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 749
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519e964926632ebd0800000000000000
+      internalID: -2602457837642061547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_11
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 650
+        width: 105
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377beeeca2a099840800000000000000
+      internalID: 5231223621144196979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_12
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 650
+        width: 134
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b401a32706c34f00800000000000000
+      internalID: 1099940467973358774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_13
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 650
+        width: 139
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b47eabb249d09b40800000000000000
+      internalID: 5445090830130771127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_14
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 647
+        width: 105
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e03d0df5c5fcbb70800000000000000
+      internalID: 8916271592989602017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa77d36cd321c560800000000000000
+      internalID: 7332181097810721445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 474
+        width: 123
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650087fbe28372800800000000000000
+      internalID: 587500049827102806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_17
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 474
+        width: 115
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042d4902bdc8f7cc0800000000000000
+      internalID: -3711092695157648832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_18
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 473
+        width: 136
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c369f6e953aa36f10800000000000000
+      internalID: 2261838585138222652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_19
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 478
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefb2800e1f9bcef0800000000000000
+      internalID: -86800816597188625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_20
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 476
+        width: 180
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b891de58ef4cba0800000000000000
+      internalID: -6069446546626606286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 79
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da96f5a0247c406d0800000000000000
+      internalID: -3025073963230336595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a24c4f2bcba8420800000000000000
+      internalID: 2633124408948173392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_23
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 270
+        width: 60
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1c01bf43d0e7910800000000000000
+      internalID: 1836920219215380920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_24
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 269
+        width: 75
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288a3909612ffde30800000000000000
+      internalID: 4530605928886806658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_25
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 269
+        width: 73
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974113833e7a13e50800000000000000
+      internalID: 6787390707766203513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 395
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e36a652790326d0800000000000000
+      internalID: -3016556938723443076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04252b293e57b5dc0800000000000000
+      internalID: -3649193452774469056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 356
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c91161184587b170800000000000000
+      internalID: 8194164591599622599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 351
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772d8608415676840800000000000000
+      internalID: 5217249832060113527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 319
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d052b92c9ca5a30800000000000000
+      internalID: 4204895039767514378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0254c5523ea8d66a0800000000000000
+      internalID: -6454349982763039456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_32
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 93
+        width: 84
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92db0f8c5972d8db0800000000000000
+      internalID: -4788127304550138583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_33
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 93
+        width: 81
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a07a06a22b0af350800000000000000
+      internalID: 6051161292768178345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_34
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 95
+        width: 85
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a80ba7a349516b0800000000000000
+      internalID: -5326188005408339412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_35
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 93
+        width: 128
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde9348a7b4b53b10800000000000000
+      internalID: 1960671913684737755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_36
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 92
+        width: 110
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54a1b4fb86395f30800000000000000
+      internalID: 4564739672050345055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_37
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 99
+        width: 136
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87ccecedf94c6df0800000000000000
+      internalID: -185692129678538868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_38
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 93
+        width: 87
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b774745f842d0b0800000000000000
+      internalID: -5705417559624942760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_39
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 52
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be96f841ce2824830800000000000000
+      internalID: 4053946565055703531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_40
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 52
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d0937207498d480800000000000000
+      internalID: -8874179856318263961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_41
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 52
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab7e0a5008268760800000000000000
+      internalID: 7459693814761814944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_42
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 52
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d479d305af9963bf0800000000000000
+      internalID: -344919021080176819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_43
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 52
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea38ed757471d4400800000000000000
+      internalID: 309929544542749614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_44
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 52
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543cc84be462c7c50800000000000000
+      internalID: 6664243668079919941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_45
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 12
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557aa28a54e1073e0800000000000000
+      internalID: -2058111745185372331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_46
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 12
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b4fcceae2eba7b0800000000000000
+      internalID: -5211822645127984357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_47
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 12
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a621b6269b1bfb0800000000000000
+      internalID: -4633718709233227188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matador_48
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 12
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37b081633f7e2e50800000000000000
+      internalID: 6786501547149801279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Matador_0: 3818433666691476980
+      Matador_1: 3089621819586959182
+      Matador_10: -2602457837642061547
+      Matador_11: 5231223621144196979
+      Matador_12: 1099940467973358774
+      Matador_13: 5445090830130771127
+      Matador_14: 8916271592989602017
+      Matador_15: 7332181097810721445
+      Matador_16: 587500049827102806
+      Matador_17: -3711092695157648832
+      Matador_18: 2261838585138222652
+      Matador_19: -86800816597188625
+      Matador_2: 6221641143976837021
+      Matador_20: -6069446546626606286
+      Matador_21: -3025073963230336595
+      Matador_22: 2633124408948173392
+      Matador_23: 1836920219215380920
+      Matador_24: 4530605928886806658
+      Matador_25: 6787390707766203513
+      Matador_26: -3016556938723443076
+      Matador_27: -3649193452774469056
+      Matador_28: 8194164591599622599
+      Matador_29: 5217249832060113527
+      Matador_3: 12320232648666757
+      Matador_30: 4204895039767514378
+      Matador_31: -6454349982763039456
+      Matador_32: -4788127304550138583
+      Matador_33: 6051161292768178345
+      Matador_34: -5326188005408339412
+      Matador_35: 1960671913684737755
+      Matador_36: 4564739672050345055
+      Matador_37: -185692129678538868
+      Matador_38: -5705417559624942760
+      Matador_39: 4053946565055703531
+      Matador_4: 2508880779614881622
+      Matador_40: -8874179856318263961
+      Matador_41: 7459693814761814944
+      Matador_42: -344919021080176819
+      Matador_43: 309929544542749614
+      Matador_44: 6664243668079919941
+      Matador_45: -2058111745185372331
+      Matador_46: -5211822645127984357
+      Matador_47: -4633718709233227188
+      Matador_48: 6786501547149801279
+      Matador_5: -8268326979615377477
+      Matador_6: -5858515916802063350
+      Matador_7: -4581554351680798635
+      Matador_8: 645074574045761192
+      Matador_9: 2442322910844162573
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

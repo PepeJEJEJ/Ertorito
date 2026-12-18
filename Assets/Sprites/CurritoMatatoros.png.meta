@@ -1,0 +1,873 @@
+fileFormatVersion: 2
+guid: 406c563a360cb5540ae97645d51f8843
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5280567401830102698
+    second: CurritoMatatoros_0
+  - first:
+      213: 2052685207763874930
+    second: CurritoMatatoros_1
+  - first:
+      213: 1787219972900918962
+    second: CurritoMatatoros_2
+  - first:
+      213: 7430301133151066336
+    second: CurritoMatatoros_3
+  - first:
+      213: 3401111102123895686
+    second: CurritoMatatoros_4
+  - first:
+      213: -3003575481705234736
+    second: CurritoMatatoros_5
+  - first:
+      213: 2790266073241872529
+    second: CurritoMatatoros_6
+  - first:
+      213: 8614280703825220414
+    second: CurritoMatatoros_7
+  - first:
+      213: -5554360989609819990
+    second: CurritoMatatoros_8
+  - first:
+      213: -315651845063078318
+    second: CurritoMatatoros_9
+  - first:
+      213: 2399691738659246338
+    second: CurritoMatatoros_10
+  - first:
+      213: -1639778690333506038
+    second: CurritoMatatoros_11
+  - first:
+      213: 293117193026470577
+    second: CurritoMatatoros_12
+  - first:
+      213: -3640334613624277472
+    second: CurritoMatatoros_13
+  - first:
+      213: 9063418980194043595
+    second: CurritoMatatoros_14
+  - first:
+      213: 4876461016324578763
+    second: CurritoMatatoros_15
+  - first:
+      213: -7992607691167457103
+    second: CurritoMatatoros_16
+  - first:
+      213: 5102268614449145709
+    second: CurritoMatatoros_17
+  - first:
+      213: 7643583906536979135
+    second: CurritoMatatoros_18
+  - first:
+      213: -7609901938199097991
+    second: CurritoMatatoros_19
+  - first:
+      213: -8460786693334280423
+    second: CurritoMatatoros_20
+  - first:
+      213: -2289946301292904602
+    second: CurritoMatatoros_21
+  - first:
+      213: -6153151732976469489
+    second: CurritoMatatoros_22
+  - first:
+      213: 6249074076647482413
+    second: CurritoMatatoros_23
+  - first:
+      213: -7401980134291316785
+    second: CurritoMatatoros_24
+  - first:
+      213: -5290293666041927325
+    second: CurritoMatatoros_25
+  - first:
+      213: -3240450469482192302
+    second: CurritoMatatoros_26
+  - first:
+      213: 1307769358050197674
+    second: CurritoMatatoros_27
+  - first:
+      213: -2912611029544734378
+    second: CurritoMatatoros_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CurritoMatatoros_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 934
+        width: 171
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659c869fce7a7b6b0800000000000000
+      internalID: -5280567401830102698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_1
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 932
+        width: 125
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274f674225a9c7c10800000000000000
+      internalID: 2052685207763874930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1042
+        width: 279
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b61e34a81b7dc810800000000000000
+      internalID: 1787219972900918962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_3
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1124
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8d6af538bbd1760800000000000000
+      internalID: 7430301133151066336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_4
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1119
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b6bbb078c233f20800000000000000
+      internalID: 3401111102123895686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_5
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1120
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0def2e453082156d0800000000000000
+      internalID: -3003575481705234736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_6
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1135
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198e76cc53409b620800000000000000
+      internalID: 2790266073241872529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_7
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1112
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e331103e8a21c8770800000000000000
+      internalID: 8614280703825220414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_8
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1126
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa00504bb12fae2b0800000000000000
+      internalID: -5554360989609819990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_9
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1121
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e815eb1549e9bf0800000000000000
+      internalID: -315651845063078318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_10
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1050
+        width: 55
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20159351cea6d4120800000000000000
+      internalID: 2399691738659246338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_11
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1114
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a068a6418f55e39e0800000000000000
+      internalID: -1639778690333506038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_12
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1141
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b207e7b88c511400800000000000000
+      internalID: 293117193026470577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_13
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1122
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026bd5bc4feea7dc0800000000000000
+      internalID: -3640334613624277472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_14
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1122
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6cffcda8bb7cd70800000000000000
+      internalID: 9063418980194043595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_15
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1090
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd111f257baca340800000000000000
+      internalID: 4876461016324578763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_16
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1120
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0a8eac6ad841190800000000000000
+      internalID: -7992607691167457103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_17
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 711
+        width: 162
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67add89546eec640800000000000000
+      internalID: 5102268614449145709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_18
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 711
+        width: 159
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba7708c017731a60800000000000000
+      internalID: 7643583906536979135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_19
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 711
+        width: 130
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d06169182346690800000000000000
+      internalID: -7609901938199097991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_20
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 712
+        width: 176
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917557f545f359a80800000000000000
+      internalID: -8460786693334280423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_21
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 493
+        width: 153
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f77bcb8f97830e0800000000000000
+      internalID: -2289946301292904602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_22
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 493
+        width: 202
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0abbd2891d9b9aa0800000000000000
+      internalID: -6153151732976469489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 253
+        width: 215
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24eca183cb29b650800000000000000
+      internalID: 6249074076647482413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_24
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 257
+        width: 199
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf51150942e64990800000000000000
+      internalID: -7401980134291316785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_25
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 253
+        width: 188
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369621e90f91596b0800000000000000
+      internalID: -5290293666041927325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_26
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 242
+        width: 190
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2522446777b9703d0800000000000000
+      internalID: -3240450469482192302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 194
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa009b26d41262210800000000000000
+      internalID: 1307769358050197674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CurritoMatatoros_28
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 20
+        width: 189
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651f91743b35497d0800000000000000
+      internalID: -2912611029544734378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CurritoMatatoros_0: -5280567401830102698
+      CurritoMatatoros_1: 2052685207763874930
+      CurritoMatatoros_10: 2399691738659246338
+      CurritoMatatoros_11: -1639778690333506038
+      CurritoMatatoros_12: 293117193026470577
+      CurritoMatatoros_13: -3640334613624277472
+      CurritoMatatoros_14: 9063418980194043595
+      CurritoMatatoros_15: 4876461016324578763
+      CurritoMatatoros_16: -7992607691167457103
+      CurritoMatatoros_17: 5102268614449145709
+      CurritoMatatoros_18: 7643583906536979135
+      CurritoMatatoros_19: -7609901938199097991
+      CurritoMatatoros_2: 1787219972900918962
+      CurritoMatatoros_20: -8460786693334280423
+      CurritoMatatoros_21: -2289946301292904602
+      CurritoMatatoros_22: -6153151732976469489
+      CurritoMatatoros_23: 6249074076647482413
+      CurritoMatatoros_24: -7401980134291316785
+      CurritoMatatoros_25: -5290293666041927325
+      CurritoMatatoros_26: -3240450469482192302
+      CurritoMatatoros_27: 1307769358050197674
+      CurritoMatatoros_28: -2912611029544734378
+      CurritoMatatoros_3: 7430301133151066336
+      CurritoMatatoros_4: 3401111102123895686
+      CurritoMatatoros_5: -3003575481705234736
+      CurritoMatatoros_6: 2790266073241872529
+      CurritoMatatoros_7: 8614280703825220414
+      CurritoMatatoros_8: -5554360989609819990
+      CurritoMatatoros_9: -315651845063078318
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
